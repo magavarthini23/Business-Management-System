@@ -1,0 +1,259 @@
+
+.sales-page {
+  padding: 30px;
+  color: #252b3b;
+}
+
+.sales-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.sales-heading h1 {
+  font-size: 27px;
+  margin: 0 0 7px;
+}
+
+.sales-heading p,
+.sales-section-heading p {
+  color: #858b9a;
+  margin: 0;
+  font-size: 14px;
+}
+
+.sales-tag {
+  background: #eaf1ff;
+  color: #4169c9;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sales-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.sales-summary-card,
+.sales-form-card,
+.sales-table-card {
+  background: white;
+  border-radius: 15px;
+  padding: 24px;
+  border: 1px solid #edf0f5;
+}
+
+.sales-summary-card span {
+  color: #858b9a;
+  font-size: 14px;
+}
+
+.sales-summary-card h2 {
+  font-size: 25px;
+  margin: 12px 0 0;
+  color: #303a52;
+}
+
+.sales-form-card,
+.sales-table-card {
+  margin-bottom: 25px;
+}
+
+.sales-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 12px;
+}
+
+.sales-section-heading h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.sales-form-icon {
+  background: #eaf1ff;
+  color: #4169c9;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+.sales-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.sales-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sales-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555e70;
+}
+
+.sales-field input,
+.sales-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #e1e5ed;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  color: #343b4d;
+  background: #fff;
+}
+
+.sales-field input:focus,
+.sales-field select:focus {
+  border-color: #6486e8;
+}
+
+.sales-field input[readonly] {
+  background: #f7f8fb;
+}
+
+.sales-total-box {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f3f6ff;
+}
+
+.sales-total-box span {
+  color: #68748d;
+  font-size: 13px;
+}
+
+.sales-total-box h2 {
+  color: #4169c9;
+  font-size: 25px;
+  margin: 8px 0 0;
+}
+
+.sales-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+.record-sale-btn {
+  border: none;
+  background: linear-gradient(135deg, #5277e8, #7455d7);
+  color: white;
+  padding: 12px 23px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.record-sale-btn:hover {
+  opacity: 0.9;
+}
+
+.record-sale-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sales-count {
+  background: #f0f3fa;
+  color: #64718a;
+  border-radius: 20px;
+  padding: 8px 13px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.sales-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sales-table th {
+  background: #f7f8fb;
+  color: #747d90;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 15px;
+}
+
+.sales-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+  color: #555e70;
+}
+
+.sales-product-name {
+  font-weight: 600;
+  color: #303a52 !important;
+}
+
+.sales-amount {
+  color: #21875b !important;
+  font-weight: 600;
+}
+
+.sales-empty {
+  text-align: center;
+  padding: 35px 10px;
+  color: #858b9a;
+}
+
+.sales-empty h3 {
+  color: #414b60;
+  margin-bottom: 8px;
+}
+
+.sales-error {
+  color: #c43c3c;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+  .sales-page {
+    padding: 18px;
+  }
+
+  .sales-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sales-summary-grid,
+  .sales-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sales-summary-card,
+  .sales-form-card,
+  .sales-table-card {
+    padding: 18px;
+  }
+}
